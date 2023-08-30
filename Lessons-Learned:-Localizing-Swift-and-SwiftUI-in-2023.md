@@ -1,3 +1,9 @@
+# NOTE
+
+### At WWDC23, Apple introduced [String Catalogs](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog), which is much more streamlined way of solving the problem than described in this article. If your project can use Xcode 15 it's probably the way to go.
+
+***
+
 # Introduction
 
 There are a lot of pages written over the years on localization, but some of the techniques are dated and now more confusing than helpful. This is an attempt to describe a simple workflow to localizing a Swift/SwiftUI app in 2023.
