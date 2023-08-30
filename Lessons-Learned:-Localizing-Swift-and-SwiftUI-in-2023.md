@@ -1,6 +1,6 @@
 # NOTE
 
-### At WWDC23, Apple introduced [String Catalogs](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog), which is much more streamlined way of solving the problem than described in this article. If your project can use Xcode 15 it's probably the way to go.
+### At WWDC23, Apple introduced [String Catalogs](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog), which is a much more streamlined way of solving the problem than described in this article. If your project can use Xcode 15 it's probably the way to go.
 
 ***
 
